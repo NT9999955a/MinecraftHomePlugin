@@ -1,0 +1,13 @@
+# HomeSystem 配置
+
+# 每个玩家最多可以设置多少个家 (-1 表示无限制)
+max-homes: -1
+
+# 传送延迟（秒）
+teleport-delay: 1
+
+# 是否允许跨世界传送
+allow-cross-world: true
+
+# 传送时是否显示粒子效果
+show-particles: true

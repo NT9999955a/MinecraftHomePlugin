@@ -1,0 +1,22 @@
+name: home
+version: '1.0.0'
+main: org.examplea.home.Home
+
+commands:
+  home:
+    description: Home system commands
+    usage: /<command> [add|remove|list|tp] <name>
+    aliases: [homes]
+
+permissions:
+  homesystem.*:
+    description: All home system permissions
+    children:
+      homesystem.use: true
+      homesystem.op: true
+  homesystem.use:
+    description: Use home system
+    default: true
+  homesystem.op:
+    description: Admin home commands
+    default: op
